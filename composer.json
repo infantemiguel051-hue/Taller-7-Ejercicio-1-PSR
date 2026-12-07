@@ -1,0 +1,19 @@
+{
+    "name": "miguelmaldonado/ejercicio1psr",
+    "description": "Ejercicio de Citas con PSR",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Miguel",
+            "email": "infantemiguel051@gmial.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Controller\\": "src/Controller/",
+            "Model\\": "src/Model/",
+            "View\\": "src/View/"
+        }
+    }
+}
